@@ -1,0 +1,10 @@
+Step			Detail
+Source	-> 		main.asm — 13,401 bytes of m68k assembly (MOT syntax)
+
+Assembler ->		vasmm68k_mot.exe v2.8e (downloaded from sun.hasenbraten.de prebuilt Win32 binary)
+
+Flags	->		-Fhunkexe (HUNK executable output)
+
+Extraction ->		CODE hunk = 836 bytes at offset 32 in the HUNKEXE file (stripped header + symbol table)
+
+Output		-> 	recovery_switcher.bin — 836 bytes of flat binary
